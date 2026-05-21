@@ -1,0 +1,12 @@
+# Compiler files
+cache/
+out/
+
+# Broadcast artifacts (forge script / forge create)
+/broadcast/
+
+# Coverage
+lcov.info
+
+# Dotenv file
+.env
